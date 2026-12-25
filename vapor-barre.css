@@ -1,0 +1,5 @@
+/* le dessin du thème, sorti de NeoDex (styles.css) en 3.6.1 */
+[data-style=vapor] body{--barF:linear-gradient(90deg,var(--violet),var(--magenta) 60%,var(--pink))}
+[data-style=vapor] body::before{height:2px;background:rgba(255,255,255,.6);box-shadow:none}
+[data-style=vapor] #start{background:#c0c0c0;color:#000;box-shadow:inset 2px 2px 0 #fff,inset -2px -2px 0 #404040}
+[data-style=vapor] #start,[data-style=vapor] #start.front{background:#c0c0c0;color:#000}

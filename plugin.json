@@ -1,7 +1,7 @@
 {
   "id": "neodex.themevapor",
   "name": "Thème Vaporwave 95",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "NDesumeur",
   "icon": "icon.png",
   "neobase": ">=4.1.0",
@@ -30,7 +30,9 @@
       "light": "#01cdfe",
       "third": "#b967ff",
       "lift": 2.6,
-      "about": "Un vieux bureau d’ordinateur en pastel : fenêtres en relief, barres de titre dégradées, grille rose à l’horizon."
+      "about": "Un vieux bureau d’ordinateur en pastel : fenêtres en relief, barres de titre dégradées, grille rose à l’horizon.",
+      "css": "vapor.css",
+      "taskbar": "vapor-barre.css"
     }
   ]
 }
